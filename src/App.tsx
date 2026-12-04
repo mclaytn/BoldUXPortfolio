@@ -28,7 +28,7 @@ const projects = [
     color: 'acid',
     visual: (
       <div className='Project-one'>
-      <img src="public/mockupvoyara.png"/>
+      <img src="./public/mockupvoyara.png"/>
       </div>
     ),
   },
