@@ -27,27 +27,8 @@ const projects = [
     tags: ['Product strategy', 'UX/UI', 'Data visualisation'],
     color: 'acid',
     visual: (
-      <div className="orbit-visual" aria-label="Orbit climate dashboard preview">
-        <div className="orbit-top">
-          <span>ORBIT / OVERVIEW</span>
-          <span>2024 — LIVE</span>
-        </div>
-        <div className="orbit-rings">
-          <div className="orbit-label">
-            <strong>64%</strong>
-            <span>less carbon</span>
-          </div>
-        </div>
-        <div className="orbit-chart">
-          <span style={{ height: '34%' }} />
-          <span style={{ height: '52%' }} />
-          <span style={{ height: '45%' }} />
-          <span style={{ height: '70%' }} />
-          <span style={{ height: '63%' }} />
-          <span style={{ height: '88%' }} />
-          <span style={{ height: '79%' }} />
-          <span style={{ height: '96%' }} />
-        </div>
+      <div className='Project-one'>
+      <img src=".src/project-one.png"/>
       </div>
     ),
   },
