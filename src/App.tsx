@@ -16,11 +16,11 @@ const Arrow = ({ diagonal = false }: { diagonal?: boolean }) => (
 const projects = [
   {
     number: '01',
-    title: 'Orbit',
+    title: 'Voyara',
     description:
-      'Turning fragmented climate data into a clear, human decision-making tool.',
-    role: 'Lead product designer',
-    timeline: '14 weeks · 2024',
+      'Creating memories in an application providing comfort and care on your trip.',
+    role: 'Product designer',
+    timeline: '14 weeks · 2026',
     longDescription:
       'Orbit brings emissions, operations and forecasting into one focused workspace. I partnered with climate analysts and product leadership to translate dense datasets into an interface that helps teams understand impact, test scenarios and make confident decisions.',
     outcome: 'A flexible decision system that cut reporting time by 64% and gave every team a shared language for climate action.',
