@@ -108,6 +108,7 @@
 .project-copy a { display: flex; gap: 1.2rem; align-items: center; font-size: .78rem; border-bottom: 1px solid; padding-bottom: .4rem; }
 .project-art { overflow: hidden; min-height: 600px; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
 .project:hover .project-art { transform: scale(.985); }
+.project-one { background: url('../public/mockupvoyara.png'); background-size: cover; background-position: center; }
 
 .orbit-visual { height: 100%; min-height: 640px; background: var(--acid); padding: 2rem; position: relative; overflow: hidden; }
 .orbit-top { display: flex; justify-content: space-between; font: 500 .58rem 'DM Mono'; }
