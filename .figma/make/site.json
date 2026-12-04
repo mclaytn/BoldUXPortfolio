@@ -1,0 +1,11 @@
+{
+  "title": "Mary Clayton",
+  "description": "A bold UX design portfolio showcasing standout case studies and creative experiments to help designers share their process, skills, and impact.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
