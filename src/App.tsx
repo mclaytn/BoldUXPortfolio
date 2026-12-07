@@ -96,10 +96,10 @@ const projects = [
   },
   {
     number: "03",
-    title: "Shopping App",
+    title: "Cross & Andersen Law Group",
     description: "Reimagining everyday banking around the moments that actually matter.",
-    role: "Senior product designer",
-    timeline: "16 weeks · 2022",
+    role: "Product designer",
+    timeline: "16 weeks · 2025",
     longDescription:
       "Noon reframes personal finance around daily rhythms instead of spreadsheets. Through research, prototyping and close collaboration with engineering, I shaped a calmer way to understand spending, build habits and move money.",
     outcome:
